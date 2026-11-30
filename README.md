@@ -34,15 +34,6 @@ Passionate about developing practical solutions, learning new technologies and c
 
 ---
 
-## 🎓 Education
-
-| | Institution | Course | Score | Year |
-|:-:|---|---|:-:|:-:|
-| 🏛️ | **Maharaja Institute of Technology**, Mysuru | B.E. – Computer Science | **CGPA 8.7** | 2022 – 2026 |
-| 📘 | **Marimallappa Pre-University College**, Mysuru | PCMB | **85%** | 2020 – 2022 |
-
----
-
 ## 💼 Experience
 
 ### 🏦 KOREMINDS — *Temenos T24 Core Banking Training*
