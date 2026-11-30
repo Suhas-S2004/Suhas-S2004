@@ -165,10 +165,6 @@ Centralized monitoring for 400+ network devices with 10+ dashboard modules, depl
   <img height="170" src="https://streak-stats.demolab.com?user=Suhas-S2004&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Suhas-S2004&theme=tokyo-night&hide_border=true&area=true"/>
-</p>
-
 ---
 
 <p align="center">
