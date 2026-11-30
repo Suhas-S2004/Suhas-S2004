@@ -60,58 +60,6 @@ Passionate about developing practical solutions, learning new technologies and c
 
 ---
 
-## 🚀 Featured Projects
-
-### 🤖 [InterviewIQ – AI-Powered Mock Interview Platform](https://github.com/Suhas-S2004/InterviewIQ) &nbsp; [![Live](https://img.shields.io/badge/Live_Demo-36BCF7?style=flat-square&logo=render&logoColor=white)](https://interviewiq-1client-1fal.onrender.com)
-- Full-stack AI mock interview platform: users upload a **PDF resume**, answer role-specific questions **by voice (speech-to-text)** and get a scored report on **confidence, communication and correctness**.
-- Built **11 secured REST APIs** in Node.js/Express with **JWT cookie authentication**, Multer + PDF.js resume parsing and MongoDB/Mongoose models for users, interviews and payments.
-- Integrated **GPT-4o-mini via OpenRouter** for question generation and answer evaluation, **Firebase Google Sign-In**, and a **Razorpay** credit system with server-side signature verification.
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenRouter_GPT--4o--mini-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
-</p>
-
-### 🌱 IoT-Based Automated Greenhouse Monitoring System with Security Management
-- IoT greenhouse system integrating **5+ sensors and smart modules** using **ESP32, Blynk Cloud and a Telegram Bot** for real-time monitoring of temperature, humidity, soil moisture and **intrusion detection**.
-- Data is securely transmitted through the Blynk platform with user authentication, and real-time alerts are sent via a custom mobile app.
-- Secure cloud-connected solution with a real-time dashboard, encrypted communication, remote device control and authenticated access, enabling **24/7 monitoring** for smart agriculture.
-
-<p>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blynk_Cloud-23C48E?style=flat-square&logo=blynk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IoT-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-</p>
-
-### 🛰️ Network Infrastructure Monitoring System — *CSIR-NAL*
-Centralized monitoring for 400+ network devices with 10+ dashboard modules, deployed on Nginx. *(See Experience above.)*
-
----
-
-## 🧩 More Projects
-
-| Project | What it does | Stack | Links |
-|---|---|---|:-:|
-| 🩺 **Prescripto** | Doctor appointment booking app | React · Node.js · MongoDB | [Code](https://github.com/Suhas-S2004/Prescripto) · [Live](https://prescripto-backend-coral.vercel.app) |
-| 🏨 **Hotel Booking** | Full-stack hotel booking platform | React · Node.js · MongoDB | [Code](https://github.com/Suhas-S2004/Hotel-Booking) · [Live](https://hotel-booking-backend-seven-iota.vercel.app) |
-| 🖼️ **Thumblify** | AI YouTube thumbnail generator (Groq Llama 3.3 + FLUX.1) | TypeScript · React · Node.js · MongoDB | [Code](https://github.com/Suhas-S2004/Thumblify) · [Live](https://thumblify-server-theta-sepia.vercel.app) |
-| 💪 **Fitness Tracker** | Full-stack fitness tracking app | TypeScript · React · Node.js | [Code](https://github.com/Suhas-S2004/FITNESS_TRACKER) · [Live](https://fitness-tracker-jade-delta.vercel.app) |
-| 🏫 **Classroom** | Full-stack classroom web app | TypeScript | [Code](https://github.com/Suhas-S2004/Classroom) |
-| ✋ **Hand Gesture Recognition** | Real-time hand gesture recognition | Python · MediaPipe | [Code](https://github.com/Suhas-S2004/Hand-gesture-recognition-using-mediapipe) |
-| 🎙️ **Speech Recognition** | Speech-to-text web project | HTML · JavaScript | [Code](https://github.com/Suhas-S2004/speech-recognition-project) |
-| 🏏 **IPL Analysis 2008–2025** | IPL data analysis dashboard | Power BI · Python | [Code](https://github.com/Suhas-S2004/IPL-Analysis-2008-2025-) |
-| 🚕 **Uber Analysis** | Uber trip data analysis dashboard | Power BI | [Code](https://github.com/Suhas-S2004/Uber-Analysis) |
-| 🛰️ **Hackwise Hackathon** | Satellite image brightness normalizer with analytics dashboard | Python · Flask · NumPy | [Code](https://github.com/Suhas-S2004/Hackwise-Hackathon-Project) |
-| 🌐 **Portfolio** | Personal portfolio website | React · Tailwind CSS | [Code](https://github.com/Suhas-S2004/react-tailwind-personal-portfolio-updated) |
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="center"><b>Languages</b></p>
